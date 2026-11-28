@@ -106,7 +106,7 @@ if(bottom_collision) {
 		
 		ds_list_destroy(_list)
 		
-		alarm[11] = 8
+		alarm[11] = 20
 		attack_combo_counter = 2
 		#endregion
 	}

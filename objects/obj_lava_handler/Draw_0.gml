@@ -1,4 +1,4 @@
-draw_set_colour(c_red)
+draw_set_colour(c_maroon)
 
 draw_rectangle(
 	0,

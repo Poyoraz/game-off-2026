@@ -54,7 +54,7 @@ start_new_phase = method(self, function() {
 	current_phase++
 	
 	if(last_phase == current_phase) {
-			
+		scr_transition_level(room_epilogue_1)
 		return
 	}
 	

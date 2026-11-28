@@ -44,7 +44,7 @@ function boss_impact_frame(duration){
 			}),
 			new WaitAnimation(duration * 1/4),
 			new RunFunctionAnimation(function() {
-				obj_player.start_transition = false
+				obj_player.start_transition = last_phase == current_phase + 1
 			}),
 		]),
 		new BaseAnimation(

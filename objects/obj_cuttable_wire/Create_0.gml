@@ -1,6 +1,5 @@
 // Inherit the parent event
-event_inherited();
-
+event_inherited()
 
 _destructable_trasmit_momentum = transmit_momentum
 transmit_momentum = method(self, function(momentum, vertical = false, type = TransmitMomentumType.COLLISION) {

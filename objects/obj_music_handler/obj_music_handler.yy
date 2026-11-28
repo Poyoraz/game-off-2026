@@ -51,5 +51,5 @@
     "path":"sprites/spr_music_box/spr_music_box.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

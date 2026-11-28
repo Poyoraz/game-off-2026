@@ -239,7 +239,7 @@ get_sprite = method(self, function() {
 	if(attack_combo_counter == 1) {
 		return [spr_attack_swipe_1, min(20 - alarm[11], 9)]
 	} else if(attack_combo_counter == 2) {
-		return [spr_attack_swipe_2, min(8 - alarm[11], 9)]
+		return [spr_attack_swipe_2, min(20 - alarm[11], 9)]
 	}
 	
 	
