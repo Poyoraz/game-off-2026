@@ -218,7 +218,9 @@ warp = method(self, function(goal_x, goal_y, traceback = false) {
 		x, 
 		y, 
 		point_direction(x, y, goal_x, goal_y),
-		sprite_index
+		get_sprite()[0],
+		0.68,
+		facing_left ? -1 : 1
 	)
 	
 	if(traceback) scr_play_sound(snd_dash)
@@ -245,8 +247,8 @@ set_bash = method(self, function(item, tp_to_while_bashing = false) {
 	item.disable_physics()
 	
 	if(object_is_ancestor(item.object_index, obj_hookable_area) || item.object_index == obj_hookable_area) {
-		x = item.x + lengthdir_x(75, item.direction)
-		y = item.y + lengthdir_y(75, item.direction)
+		x = item.x + lengthdir_x(-75, item.direction)
+		y = item.y + lengthdir_y(-75, item.direction)
 		
 		hook_bash = true
 	} else {

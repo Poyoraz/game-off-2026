@@ -6,6 +6,7 @@ function MainMenu() : BaseRoom() constructor{
 			new ButtonNode("New Game", {
 				on_click: function() {
 					global.persistent_player_data = new PersistentPlayerData()
+					texture_prefetch("Player")
 					
 					room_goto(lvl1pt2)
 				}
@@ -14,6 +15,7 @@ function MainMenu() : BaseRoom() constructor{
 				on_click: function() {
 					global.SEND_TO_CHECKPOINT = true
 					global.persistent_player_data = new PersistentPlayerData()
+					texture_prefetch("Player")
 					
 					room_goto(SaveHandler.file.current_level)
 				}

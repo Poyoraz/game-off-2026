@@ -16,13 +16,11 @@ function impact_frame(duration){
 				layer_set_fx("Instances", impact_frame.DARKEN_EFFECT)
 				layer_set_fx("Player", impact_frame.DARKEN_EFFECT)
 				layer_set_fx("Background", impact_frame.WHITEN_EFFECT)
-				layer_set_fx("ShakeLayer", impact_frame.SHAKE_EFFECT)
 			},
 			function() {
 				layer_clear_fx("Instances")
 				layer_clear_fx("Player")
 				layer_clear_fx("Background")
-				layer_clear_fx("ShakeLayer")
 			}
 		)
 	])

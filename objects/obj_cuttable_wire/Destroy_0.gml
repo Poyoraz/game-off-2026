@@ -1,0 +1,3 @@
+scr_add_flag(wire_flag)
+
+scr_transition_level(room_level_4_entrance)

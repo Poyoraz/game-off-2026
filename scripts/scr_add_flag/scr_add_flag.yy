@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_add_flag",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_add_flag",
+  "parent":{
+    "name":"SaveHandling",
+    "path":"folders/SaveHandling.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -6,3 +6,5 @@ on_grapple_hook = method(self, function() {
 		
 	return noone
 })
+
+direction = image_angle
