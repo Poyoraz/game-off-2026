@@ -1,11 +1,11 @@
 enemies = []
 
 with(obj_enemy) {
-	array_push(other.enemies, self)
+	array_push(other.enemies, id)
 }
 
 with(obj_enemy_spawner) {
-	array_push(other.enemies, self)
+	array_push(other.enemies, id)
 }
 
 on_clear = function() {

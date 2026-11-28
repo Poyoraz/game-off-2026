@@ -15,8 +15,6 @@ function DrawRectangleAnimation(left, up, right, down) constructor{
 			context[3],
 			false
 		)
-		
-		show_debug_message(context)
 	}
 	
 	script_execute(BaseAnimation, undefined, condition, undefined, undefined, draw)

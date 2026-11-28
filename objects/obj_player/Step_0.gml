@@ -45,8 +45,14 @@ if (!controls_disabled) {
 			horizontal_speed += input_sign * 5
 		} else if(input_sign != h_dir && bottom_collision) {
 			horizontal_speed = input_sign * 5
-		} else if(h_abs < dash_max * 1.2 && !bottom_collision) {
-			horizontal_speed += input_sign * max(5, h_abs/5)
+		} else if(!bottom_collision) {
+			
+			if(input_sign != h_dir) {
+				horizontal_speed += input_sign * max(0.4, h_abs/40)
+			}
+			if(h_abs < dash_max * 1.2) {
+				horizontal_speed += input_sign * max(5, h_abs/5)
+			}
 		}
 		
 		if(bottom_collision) {
