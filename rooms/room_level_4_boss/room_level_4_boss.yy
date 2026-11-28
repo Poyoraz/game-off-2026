@@ -1,7 +1,7 @@
 {
   "$GMRoom":"v1",
   "%Name":"room_level_4_boss",
-  "creationCodeFile":"",
+  "creationCodeFile":"rooms/room_level_4_boss/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":true,
   "inheritLayers":false,

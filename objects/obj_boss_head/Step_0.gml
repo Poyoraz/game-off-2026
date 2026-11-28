@@ -65,8 +65,8 @@ if(current_phase > 0 && !phase_break) {
 				_inst.brain_disabled_timer = 15
 			}
 				
-			_inst.transmit_momentum(_mx, false, TransmitMomentumType.SHOCKWAVE)
-			_inst.transmit_momentum(_my, true, TransmitMomentumType.SHOCKWAVE)
+			_inst.transmit_momentum(_mx, false, TransmitMomentumType.BOSS_SHOCKWAVE)
+			_inst.transmit_momentum(_my, true, TransmitMomentumType.BOSS_SHOCKWAVE)
 			
 			if(
 				_inst.object_index == obj_destructable_terrain

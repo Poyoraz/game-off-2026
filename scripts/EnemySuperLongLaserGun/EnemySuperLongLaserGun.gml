@@ -1,5 +1,5 @@
 function EnemySuperLongLaserGun() : EnemyWeapon() constructor{
-	initial_cooldown = 400
+	initial_cooldown = 800
 	
 	cooldown = initial_cooldown
 	range = 4444
@@ -13,7 +13,7 @@ function EnemySuperLongLaserGun() : EnemyWeapon() constructor{
 			laser_direction = scr_ease_value_angle(
 				laser_direction,
 				point_direction(enemy.x, enemy.y, obj_player.x, obj_player.y),
-				15,
+				10,
 				true,
 			)
 			

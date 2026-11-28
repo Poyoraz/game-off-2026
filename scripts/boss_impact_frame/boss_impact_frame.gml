@@ -28,7 +28,8 @@ function boss_impact_frame(duration){
 			
 			if(!instance_exists(obj_music_handler)) {
 				var _music = instance_create_depth(-100, -100, -100, obj_music_handler, {
-					ambient_theme: mus_final_boss
+					ambient_theme: mus_final_boss,
+					gain: 2
 				})
 				
 				with(_music) {

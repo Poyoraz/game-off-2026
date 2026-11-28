@@ -18,7 +18,7 @@ on_clear = function() {
 summon_enemies = function() {
 	var _last_x = 600
 	
-	for (var i = 0; i < 10; ++i) {
+	for (var i = 0; i < 6; ++i) {
 	    var _enemy = instance_create_depth(
 			_last_x,
 			200 + irandom_range(-20, 50),

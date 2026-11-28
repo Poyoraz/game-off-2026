@@ -7,6 +7,13 @@ function scr_transition_song(old_handler){
 		scr_get_current_song()
 	)
 	
+	
+	if(do_slide) {
+		var _len = audio_sound_get_track_position(old_handler.sound_ref)
+		
+		audio_sound_set_track_position(old_handler.sound_ref, _len)
+	}
+	
 	audio_sound_gain(
 		sound_ref,
 		0,
