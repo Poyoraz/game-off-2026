@@ -75,6 +75,11 @@ damage = method(self, function() {
 	global.persistent_player_data.hp--
 	invincibility = invincibility_duration
 	
+	scr_play_sound(choose(
+		snd_player_hurt_1,
+		snd_player_hurt_2
+	))
+	
 	check_for_death()
 })
 

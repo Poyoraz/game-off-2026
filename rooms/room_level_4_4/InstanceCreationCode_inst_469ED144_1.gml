@@ -16,26 +16,52 @@ on_clear = function() {
 }
 
 summon_enemies = function() {
-	var _last_x = 600
+	if(obj_player.x > 3400) {
+		var _last_x = 600
 	
-	for (var i = 0; i < 6; ++i) {
-	    var _enemy = instance_create_depth(
-			_last_x,
-			200 + irandom_range(-20, 50),
-			depth - 1,
-			choose(
-				obj_enemy_grounded_gun,
-				obj_enemy_grounded_gun,
-				obj_enemy_grounded_gun,
-				obj_enemy_grounded_gun,
-				obj_enemy_grounded_laser,
-				obj_enemy_flying_gun,
+		for (var i = 0; i < 6; ++i) {
+		    var _enemy = instance_create_depth(
+				_last_x,
+				200 + irandom_range(-20, 50),
+				depth - 1,
+				choose(
+					obj_enemy_grounded_gun,
+					obj_enemy_grounded_gun,
+					obj_enemy_grounded_gun,
+					obj_enemy_grounded_gun,
+					obj_enemy_grounded_laser,
+					obj_enemy_flying_gun,
+				)
 			)
-		)
 		
-		array_push(enemies, _enemy)
+			array_push(enemies, _enemy)
 		
-		_last_x += irandom_range(96, 200)
+			_last_x += irandom_range(96, 200)
+		}
+	} else {
+		
+		var _last_x = 5248
+	
+		for (var i = 0; i < 6; ++i) {
+		    var _enemy = instance_create_depth(
+				_last_x,
+				200 + irandom_range(-20, 50),
+				depth - 1,
+				choose(
+					obj_enemy_grounded_gun,
+					obj_enemy_grounded_gun,
+					obj_enemy_grounded_gun,
+					obj_enemy_grounded_gun,
+					obj_enemy_grounded_laser,
+					obj_enemy_flying_gun,
+				)
+			)
+		
+			array_push(enemies, _enemy)
+		
+			_last_x -= irandom_range(96, 200)
+		}
+	
 	}
 }
 
