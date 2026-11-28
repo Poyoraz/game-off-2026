@@ -109,10 +109,10 @@ if(!_currently_wall_sliding && audio_is_playing(snd_wall_slide)) scr_stop_sound(
 if(bashing) {
 	
 
-	var held_right = keyboard_check(ord("D")),
-		held_left = keyboard_check(ord("A")),
-		held_up = keyboard_check(ord("W")),
-		held_down = keyboard_check(ord("S"))
+	var held_right = keyboard_check_pressed(ord("D")),
+		held_left = keyboard_check_pressed(ord("A")),
+		held_up = keyboard_check_pressed(ord("W")),
+		held_down = keyboard_check_pressed(ord("S"))
 		
 	var _dir = get_angle_from_input(
 		held_right - held_left,
