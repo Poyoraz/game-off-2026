@@ -198,6 +198,7 @@
     {"id":{"name":"room_init","path":"rooms/room_init/room_init.yy",},},
     {"id":{"name":"room_level_4_1","path":"rooms/room_level_4_1/room_level_4_1.yy",},},
     {"id":{"name":"room_level_4_2","path":"rooms/room_level_4_2/room_level_4_2.yy",},},
+    {"id":{"name":"room_level_4_3","path":"rooms/room_level_4_3/room_level_4_3.yy",},},
     {"id":{"name":"room_level_4_boss","path":"rooms/room_level_4_boss/room_level_4_boss.yy",},},
     {"id":{"name":"room_level_4_entrance","path":"rooms/room_level_4_entrance/room_level_4_entrance.yy",},},
     {"id":{"name":"room_main_menu","path":"rooms/room_main_menu/room_main_menu.yy",},},
@@ -277,6 +278,7 @@
     {"id":{"name":"EnemyExplosiveGun","path":"scripts/EnemyExplosiveGun/EnemyExplosiveGun.yy",},},
     {"id":{"name":"EnemyLaserGun","path":"scripts/EnemyLaserGun/EnemyLaserGun.yy",},},
     {"id":{"name":"EnemyStomp","path":"scripts/EnemyStomp/EnemyStomp.yy",},},
+    {"id":{"name":"EnemySuperLongLaserGun","path":"scripts/EnemySuperLongLaserGun/EnemySuperLongLaserGun.yy",},},
     {"id":{"name":"EnemyWeapon","path":"scripts/EnemyWeapon/EnemyWeapon.yy",},},
     {"id":{"name":"flex_handlers","path":"scripts/flex_handlers/flex_handlers.yy",},},
     {"id":{"name":"get_angle_from_input","path":"scripts/get_angle_from_input/get_angle_from_input.yy",},},
@@ -596,6 +598,7 @@
     {"roomId":{"name":"room_level_4_boss","path":"rooms/room_level_4_boss/room_level_4_boss.yy",},},
     {"roomId":{"name":"lvl1pt2","path":"rooms/lvl1pt2/lvl1pt2.yy",},},
     {"roomId":{"name":"room_level_4_2","path":"rooms/room_level_4_2/room_level_4_2.yy",},},
+    {"roomId":{"name":"room_level_4_3","path":"rooms/room_level_4_3/room_level_4_3.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

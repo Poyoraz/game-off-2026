@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"EnemySuperLongLaserGun",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"EnemySuperLongLaserGun",
+  "parent":{
+    "name":"Weapon",
+    "path":"folders/Enemies/Weapon.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
