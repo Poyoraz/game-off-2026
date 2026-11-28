@@ -19,6 +19,7 @@
     {"name":"inst_D1DD84A","path":"rooms/room_level_4_entrance/room_level_4_entrance.yy",},
     {"name":"inst_332AAC00","path":"rooms/room_level_4_entrance/room_level_4_entrance.yy",},
     {"name":"inst_1A651017","path":"rooms/room_level_4_entrance/room_level_4_entrance.yy",},
+    {"name":"inst_776E70DE","path":"rooms/room_level_4_entrance/room_level_4_entrance.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -40,6 +41,9 @@
         {"$GMRInstance":"v4","%Name":"inst_1A651017","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1A651017","objectId":{"name":"obj_level_transition","path":"objects/obj_level_transition/obj_level_transition.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_level_transition","path":"objects/obj_level_transition/obj_level_transition.yy",},"propertyId":{"name":"target_room","path":"objects/obj_level_transition/obj_level_transition.yy",},"resource":{"name":"room_level_4_1","path":"rooms/room_level_4_1/room_level_4_1.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"room_level_4_1",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":3.0,"x":0.0,"y":928.0,},
+        {"$GMRInstance":"v4","%Name":"inst_776E70DE","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_776E70DE","objectId":{"name":"obj_level_transition","path":"objects/obj_level_transition/obj_level_transition.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_level_transition","path":"objects/obj_level_transition/obj_level_transition.yy",},"propertyId":{"name":"target_room","path":"objects/obj_level_transition/obj_level_transition.yy",},"resource":{"name":"room_level_4_2","path":"rooms/room_level_4_2/room_level_4_2.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"room_level_4_2",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":3.0,"x":0.0,"y":1184.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4286545791,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

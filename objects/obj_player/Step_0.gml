@@ -106,6 +106,24 @@ if (!controls_disabled) {
 
 if(!_currently_wall_sliding && audio_is_playing(snd_wall_slide)) scr_stop_sound(snd_wall_slide)
 
+if(bashing) {
+	
+
+	var held_right = keyboard_check(ord("D")),
+		held_left = keyboard_check(ord("A")),
+		held_up = keyboard_check(ord("W")),
+		held_down = keyboard_check(ord("S"))
+		
+	var _dir = get_angle_from_input(
+		held_right - held_left,
+		held_down - held_up
+	)
+
+	if(!is_undefined(_dir)) {
+		bash(_dir)
+	}
+}
+
 if(!dashing) dash_cooldown--
 
 event_inherited()

@@ -144,6 +144,7 @@
     {"name":"lvl1pt2","order":3,"path":"rooms/lvl1pt2/lvl1pt2.yy",},
     {"name":"room_base","order":12,"path":"rooms/room_base/room_base.yy",},
     {"name":"room_level_4_1","order":1,"path":"rooms/room_level_4_1/room_level_4_1.yy",},
+    {"name":"room_level_4_2","order":6,"path":"rooms/room_level_4_2/room_level_4_2.yy",},
     {"name":"room_wall_test","order":7,"path":"rooms/room_wall_test/room_wall_test.yy",},
     {"name":"__scribble_class_event","order":1,"path":"scripts/__scribble_class_event/__scribble_class_event.yy",},
     {"name":"__scribble_class_font","order":2,"path":"scripts/__scribble_class_font/__scribble_class_font.yy",},

@@ -23,6 +23,8 @@ ui_transparency = 0
 visual_health_perc = 100
 mouse_on_enemy = false
 
+
+
 on_death = method(self, function() {
 	scr_play_sound(death_sound)
 })

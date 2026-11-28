@@ -1,0 +1,1 @@
+if(SaveHandler.file.has_flag("wire_flag_2")) instance_destroy()
