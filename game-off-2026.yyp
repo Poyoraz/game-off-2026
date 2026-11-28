@@ -152,6 +152,7 @@
     {"id":{"name":"obj_enemy_stationary_gun","path":"objects/obj_enemy_stationary_gun/obj_enemy_stationary_gun.yy",},},
     {"id":{"name":"obj_enemy_stationary_laser","path":"objects/obj_enemy_stationary_laser/obj_enemy_stationary_laser.yy",},},
     {"id":{"name":"obj_enemy_stationary_stomp","path":"objects/obj_enemy_stationary_stomp/obj_enemy_stationary_stomp.yy",},},
+    {"id":{"name":"obj_enemy_stationary","path":"objects/obj_enemy_stationary/obj_enemy_stationary.yy",},},
     {"id":{"name":"obj_enemy_weak","path":"objects/obj_enemy_weak/obj_enemy_weak.yy",},},
     {"id":{"name":"obj_enemy","path":"objects/obj_enemy/obj_enemy.yy",},},
     {"id":{"name":"obj_explosive_bullet","path":"objects/obj_explosive_bullet/obj_explosive_bullet.yy",},},

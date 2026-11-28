@@ -17,8 +17,8 @@
     "path":"folders/Enemies/Stationary.yy",
   },
   "parentObjectId":{
-    "name":"obj_enemy_grounded",
-    "path":"objects/obj_enemy_grounded/obj_enemy_grounded.yy",
+    "name":"obj_enemy_stationary",
+    "path":"objects/obj_enemy_stationary/obj_enemy_stationary.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

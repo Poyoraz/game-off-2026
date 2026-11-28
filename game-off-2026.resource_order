@@ -115,6 +115,7 @@
     {"name":"obj_enemy_stationary_gun","order":1,"path":"objects/obj_enemy_stationary_gun/obj_enemy_stationary_gun.yy",},
     {"name":"obj_enemy_stationary_laser","order":2,"path":"objects/obj_enemy_stationary_laser/obj_enemy_stationary_laser.yy",},
     {"name":"obj_enemy_stationary_stomp","order":3,"path":"objects/obj_enemy_stationary_stomp/obj_enemy_stationary_stomp.yy",},
+    {"name":"obj_enemy_stationary","order":19,"path":"objects/obj_enemy_stationary/obj_enemy_stationary.yy",},
     {"name":"obj_enemy_weak","order":16,"path":"objects/obj_enemy_weak/obj_enemy_weak.yy",},
     {"name":"obj_enemy","order":17,"path":"objects/obj_enemy/obj_enemy.yy",},
     {"name":"obj_explosive_bullet","order":8,"path":"objects/obj_explosive_bullet/obj_explosive_bullet.yy",},
