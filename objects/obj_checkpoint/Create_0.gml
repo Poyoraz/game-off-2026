@@ -14,6 +14,8 @@ interact = function() {
 		depth - 10
 	)
 	
+	global.persistent_player_data.hp = 4
+	
 	SaveHandler.file.activate_checkpoint()
 	
 	save_game()

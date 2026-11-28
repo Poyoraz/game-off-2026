@@ -16,9 +16,13 @@ on_any_death = method(self, function(_enemy) {
 	
 	if(array_length(enemies) == 0) {
 		on_clear()
-		instance_destroy()
+		if(!_suppress_destroy) {
+			instance_destroy()
+		}
 	}
 })
+
+_suppress_destroy = false
 
 on_enemy_spawn = method(self, function(_enemy_spawner, _enemy) {
 	if(!array_contains(enemies, _enemy_spawner.id)) return;

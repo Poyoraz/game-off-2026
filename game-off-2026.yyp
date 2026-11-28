@@ -199,6 +199,7 @@
     {"id":{"name":"room_level_4_1","path":"rooms/room_level_4_1/room_level_4_1.yy",},},
     {"id":{"name":"room_level_4_2","path":"rooms/room_level_4_2/room_level_4_2.yy",},},
     {"id":{"name":"room_level_4_3","path":"rooms/room_level_4_3/room_level_4_3.yy",},},
+    {"id":{"name":"room_level_4_4","path":"rooms/room_level_4_4/room_level_4_4.yy",},},
     {"id":{"name":"room_level_4_boss","path":"rooms/room_level_4_boss/room_level_4_boss.yy",},},
     {"id":{"name":"room_level_4_entrance","path":"rooms/room_level_4_entrance/room_level_4_entrance.yy",},},
     {"id":{"name":"room_main_menu","path":"rooms/room_main_menu/room_main_menu.yy",},},
@@ -599,6 +600,7 @@
     {"roomId":{"name":"lvl1pt2","path":"rooms/lvl1pt2/lvl1pt2.yy",},},
     {"roomId":{"name":"room_level_4_2","path":"rooms/room_level_4_2/room_level_4_2.yy",},},
     {"roomId":{"name":"room_level_4_3","path":"rooms/room_level_4_3/room_level_4_3.yy",},},
+    {"roomId":{"name":"room_level_4_4","path":"rooms/room_level_4_4/room_level_4_4.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
