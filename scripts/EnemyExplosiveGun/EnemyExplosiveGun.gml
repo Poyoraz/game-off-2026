@@ -7,10 +7,10 @@ function EnemyExplosiveGun() : EnemyWeapon() constructor{
 			cooldown--
 			
 			if(cooldown < 0) {
-				instance_create_depth(
+				instance_create_layer(
 					enemy.x,
 					enemy.y,
-					enemy.depth - 1,
+					enemy.layer,
 					obj_explosive_bullet,
 					{
 						direction: point_direction(enemy.x, enemy.y, obj_player.x, obj_player.y)

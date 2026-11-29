@@ -1,8 +1,8 @@
 function run_headless_animation(animation, _x, _y, _depth, use_ui_layer = false){
-	var handler = instance_create_depth(
+	var handler = instance_create_layer(
 		_x,
 		_y,
-		_depth,
+		layer,
 		obj_animation_runner,
 		{
 			gui_item: use_ui_layer

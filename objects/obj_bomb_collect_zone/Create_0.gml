@@ -14,7 +14,7 @@ interact = function(this) {
 	if(instance_exists(obj_bomb)) return;
 	if(!scr_hook_head_attached()) return;
 	
-	var _block = instance_create_depth(x, y + 128, obj_player.depth - 1, obj_bomb)
+	var _block = instance_create_layer(x, y + 128, obj_player.layer, obj_bomb)
 		
 	obj_player.x = x
 	obj_player.y = y + 128

@@ -20,10 +20,10 @@ summon_enemies = function() {
 		var _last_x = 600
 	
 		for (var i = 0; i < 6; ++i) {
-		    var _enemy = instance_create_depth(
+		    var _enemy = instance_create_layer(
 				_last_x,
 				200 + irandom_range(-20, 50),
-				depth - 1,
+				layer,
 				choose(
 					obj_enemy_grounded_gun,
 					obj_enemy_grounded_gun,
@@ -43,10 +43,10 @@ summon_enemies = function() {
 		var _last_x = 5248
 	
 		for (var i = 0; i < 6; ++i) {
-		    var _enemy = instance_create_depth(
+		    var _enemy = instance_create_layer(
 				_last_x,
 				200 + irandom_range(-20, 50),
-				depth - 1,
+				layer,
 				choose(
 					obj_enemy_grounded_gun,
 					obj_enemy_grounded_gun,

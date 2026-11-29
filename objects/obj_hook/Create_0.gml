@@ -38,10 +38,10 @@ stop_speed = function(contacted) {
 fail_hook = function() {
 	scr_play_sound(snd_grapple_suckback)
 		
-	instance_create_depth(
+	instance_create_layer(
 		x,
 		y,
-		depth,
+		layer,
 		obj_failed_hook,
 		{
 			direction
