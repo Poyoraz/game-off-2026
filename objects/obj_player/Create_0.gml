@@ -245,6 +245,23 @@ get_sprite = method(self, function() {
 	
 	return [spr_player_idle, floor((current_time % 1500) / 750) ]
 })
+
+get_hook_pos = method(self, function() {
+	var _left_multiplier = facing_left ? -1 : 1
+	
+	if(attack_combo_counter == 1) {
+		return [x, y]
+	} else if(attack_combo_counter == 2) {
+		return [x, y]
+	}
+	
+	var _image_index = floor((current_time % 1500) / 750)
+	
+	return [
+		[ x + 144 * _left_multiplier, y - 29 ],
+		[ x + 154 * _left_multiplier, y - 17 ]
+	][_image_index]
+})
 #endregion
 
 #region Bash Methods

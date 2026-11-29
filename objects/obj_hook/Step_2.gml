@@ -6,11 +6,13 @@ if(instance_exists(grappled)) {
 	y += _displacement_y
 }
 
-
+var _px = px,
+	_py = py
+	
 with(obj_player) {
 	var line_collides = collision_line(
-		x,
-		y,
+		_px,
+		_py,
 		other.x,
 		other.y,
 		obj_collidable,
@@ -18,7 +20,7 @@ with(obj_player) {
 		true
 	)
 		
-	if(instance_exists(line_collides)) {
+	if(false && instance_exists(line_collides)) {
 		other.fail_hook()
 	}
 }

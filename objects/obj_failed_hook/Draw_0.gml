@@ -1,5 +1,9 @@
-var _px = obj_player.x,
-	_py = obj_player.y,
+var _pos = obj_player.get_hook_pos()
+
+
+
+var _px = _pos[0],
+	_py = _pos[1],
 	_hook_butt_x = x - lengthdir_x(50, direction),
 	_hook_butt_y = y - lengthdir_y(50, direction),
 	_dir = point_direction(_px, _py, _hook_butt_x, _hook_butt_y),

@@ -10,6 +10,11 @@ speed = 0
 image_xscale = 0.15
 image_yscale = 0.15
 
+var _pos = obj_player.get_hook_pos()
+
+px = _pos[0]
+py = _pos[1]
+
 // sprite_get_width(spr_chain_link_face) -> 440
 
 CHAIN_STEP_SIZE = (440 - 150) * image_xscale

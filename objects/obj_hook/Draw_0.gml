@@ -1,10 +1,12 @@
-var _px = obj_player.x,
-	_py = obj_player.y,
+var _pos = obj_player.get_hook_pos()
+
+var _px = px,
+	_py = py,
 	_hook_butt_x = x - lengthdir_x(50, direction),
 	_hook_butt_y = y - lengthdir_y(50, direction),
 	_dir = point_direction(_px, _py, _hook_butt_x, _hook_butt_y),
 	// Remove ~1 link to stop extra drawing
-	_dist = point_distance(_px, _py, _hook_butt_x, _hook_butt_y) - 60
+	_dist = point_distance(_px, _py, _hook_butt_x, _hook_butt_y) - 20
 
 for (var i = 0; i < _dist; i += CHAIN_STEP_SIZE * 2) {
     draw_sprite_ext(

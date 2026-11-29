@@ -11,7 +11,9 @@ if(scr_hook_head_attached()) {
 	
 	scr_play_sound(snd_grapple_fire)
 	
-	var hook = instance_create_layer(x, y, layer, obj_hook, {
+	var _grapple_pos = get_hook_pos()
+	
+	var hook = instance_create_layer(_grapple_pos[0], _grapple_pos[1], layer, obj_hook, {
 		speed: 120,
 		direction: _dir,
 		image_angle: _dir

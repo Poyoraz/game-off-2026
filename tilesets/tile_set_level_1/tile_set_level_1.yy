@@ -1,14 +1,20 @@
 {
   "$GMTileSet":"v1",
   "%Name":"tile_set_level_1",
-  "autoTileSets":[],
+  "autoTileSets":[
+    {"$GMAutoTileSet":"","%Name":"autotile_1","closed_edge":true,"name":"autotile_1","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[
+        65,71,68,196,4,185,196,196,20,196,196,196,196,196,196,196,196,196,196,196,34,196,196,196,67,196,196,
+        196,162,196,196,196,281,196,32,196,35,196,163,196,160,196,249,196,377,196,121,
+      ],},
+    {"$GMAutoTileSet":"","%Name":"autotile_2","closed_edge":false,"name":"autotile_2","resourceType":"GMAutoTileSet","resourceVersion":"2.0","tiles":[801,905,901,770,777,832,779,768,773,842,836,772,898,896,900,838,],},
+  ],
   "macroPageTiles":{
     "SerialiseHeight":0,
     "SerialiseWidth":0,
     "TileSerialiseData":[],
   },
   "name":"tile_set_level_1",
-  "out_columns":0,
+  "out_columns":36,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
@@ -17,7 +23,10 @@
   },
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_tile_set_level_1",
+    "path":"sprites/spr_tile_set_level_1/spr_tile_set_level_1.yy",
+  },
   "spriteNoExport":false,
   "textureGroupId":{
     "name":"Default",
@@ -25,11 +34,11 @@
   },
   "tileAnimationFrames":[],
   "tileAnimationSpeed":15.0,
-  "tileHeight":16,
+  "tileHeight":32,
   "tilehsep":0,
   "tilevsep":0,
-  "tileWidth":16,
+  "tileWidth":32,
   "tilexoff":0,
   "tileyoff":0,
-  "tile_count":0,
+  "tile_count":1312,
 }
