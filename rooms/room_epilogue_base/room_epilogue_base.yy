@@ -23,7 +23,7 @@
         {"name":"g_Distort2Scale","type":0,"value":"115",},
         {"name":"g_Distort2Scale","type":0,"value":"15",},
         {"name":"g_Distort1Amount","type":0,"value":"3",},
-        {"name":"g_Distort2Amount","type":0,"value":"36",},
+        {"name":"g_Distort2Amount","type":0,"value":"24",},
         {"name":"g_ChromaSpreadAmount","type":0,"value":"1",},
         {"name":"g_CamOffsetScale","type":0,"value":"1",},
         {"name":"g_GlintCol","type":1,"value":"#FF444444",},
