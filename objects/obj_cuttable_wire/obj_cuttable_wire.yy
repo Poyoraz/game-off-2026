@@ -7,7 +7,9 @@
   ],
   "managed":true,
   "name":"obj_cuttable_wire",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_physics_item","path":"objects/obj_physics_item/obj_physics_item.yy",},"propertyId":{"name":"drawn_sprite","path":"objects/obj_physics_item/obj_physics_item.yy",},"resource":{"name":"spr_cuttable_wire","path":"sprites/spr_cuttable_wire/spr_cuttable_wire.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_cuttable_wire",},
+  ],
   "parent":{
     "name":"Level 4",
     "path":"folders/Levels/Level 4.yy",

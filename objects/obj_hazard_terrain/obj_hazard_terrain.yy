@@ -3,10 +3,13 @@
   "%Name":"obj_hazard_terrain",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_hazard_terrain",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_physics_item","path":"objects/obj_physics_item/obj_physics_item.yy",},"propertyId":{"name":"drawn_sprite","path":"objects/obj_physics_item/obj_physics_item.yy",},"resource":{"name":"spr_hazard_9slice","path":"sprites/spr_hazard_9slice/spr_hazard_9slice.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_hazard_9slice",},
+  ],
   "parent":{
     "name":"Terrain",
     "path":"folders/BlockTerrain/Terrain.yy",

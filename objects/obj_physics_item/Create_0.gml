@@ -6,6 +6,12 @@ right_collision = false
 affected_by_gravity = true
 affected_by_airdrag = true
 
+image_idx = -1
+
+if(drawn_sprite == noone) {
+	drawn_sprite = sprite_index
+}
+
 transmit_momentum = method(self, function(momentum, vertical = false, type = TransmitMomentumType.COLLISION) {
 	var transferred_speed = (momentum/weight)// * 0.85
 	

@@ -7,7 +7,9 @@
   ],
   "managed":true,
   "name":"obj_destructable_terrain",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_physics_item","path":"objects/obj_physics_item/obj_physics_item.yy",},"propertyId":{"name":"drawn_sprite","path":"objects/obj_physics_item/obj_physics_item.yy",},"resource":{"name":"spr_destructable_9slice","path":"sprites/spr_destructable_9slice/spr_destructable_9slice.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_destructable_9slice",},
+  ],
   "parent":{
     "name":"Terrain",
     "path":"folders/BlockTerrain/Terrain.yy",

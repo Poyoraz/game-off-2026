@@ -46,6 +46,7 @@
     {"$GMObjectProperty":"v2","%Name":"is_bashable","filters":[],"listItems":[],"multiselect":false,"name":"is_bashable","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"tp_to_while_bashing","filters":[],"listItems":[],"multiselect":false,"name":"tp_to_while_bashing","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
     {"$GMObjectProperty":"v2","%Name":"physics_disabled","filters":[],"listItems":[],"multiselect":false,"name":"physics_disabled","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"False","varType":3,},
+    {"$GMObjectProperty":"v2","%Name":"drawn_sprite","filters":[],"listItems":[],"multiselect":false,"name":"drawn_sprite","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
