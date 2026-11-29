@@ -168,6 +168,7 @@
     {"id":{"name":"obj_malleable_block","path":"objects/obj_malleable_block/obj_malleable_block.yy",},},
     {"id":{"name":"obj_malleable_terrain","path":"objects/obj_malleable_terrain/obj_malleable_terrain.yy",},},
     {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
+    {"id":{"name":"obj_moving_platform","path":"objects/obj_moving_platform/obj_moving_platform.yy",},},
     {"id":{"name":"obj_music_handler","path":"objects/obj_music_handler/obj_music_handler.yy",},},
     {"id":{"name":"obj_parallax_handler","path":"objects/obj_parallax_handler/obj_parallax_handler.yy",},},
     {"id":{"name":"obj_physics_item_that_jumps","path":"objects/obj_physics_item_that_jumps/obj_physics_item_that_jumps.yy",},},

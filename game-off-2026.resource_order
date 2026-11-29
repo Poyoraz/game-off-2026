@@ -126,6 +126,7 @@
     {"name":"obj_malleable_block","order":3,"path":"objects/obj_malleable_block/obj_malleable_block.yy",},
     {"name":"obj_malleable_terrain","order":2,"path":"objects/obj_malleable_terrain/obj_malleable_terrain.yy",},
     {"name":"obj_menu","order":9,"path":"objects/obj_menu/obj_menu.yy",},
+    {"name":"obj_moving_platform","order":2,"path":"objects/obj_moving_platform/obj_moving_platform.yy",},
     {"name":"obj_parallax_handler","order":8,"path":"objects/obj_parallax_handler/obj_parallax_handler.yy",},
     {"name":"obj_physics_item_that_jumps","order":5,"path":"objects/obj_physics_item_that_jumps/obj_physics_item_that_jumps.yy",},
     {"name":"obj_player_location_marker","order":7,"path":"objects/obj_player_location_marker/obj_player_location_marker.yy",},

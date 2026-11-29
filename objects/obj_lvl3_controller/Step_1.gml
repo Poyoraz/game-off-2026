@@ -38,8 +38,8 @@ switch(level_state) {
 			platform_l.lock_vertical = false
 			platform_r.lock_vertical = false
 			
-			platform_l.min_y =
-			platform_r.min_x = 
+			//platform_l.min_y =
+			//platform_r.min_x = 
 			
 			level_state++
 		}
@@ -47,14 +47,8 @@ switch(level_state) {
 	
 	case 5: // summon enemies on plaforms off-screen and raise platforms
 		summon_enemies()
-		
-		if (platform_l.y >= mid_pos) {
-			platform_l.vertical_speed = scr_ease_value(platform_l.vertical_speed, -20, 4)
-			platform_r.vertical_speed = scr_ease_value(platform_r.vertical_speed, -20, 4)
-		} else {
-			platform_l.lock_vertical = true
-			platform_r.lock_vertical = true
-		}
+		platform_l.y = scr_ease_value(platform_l.y, high_pos, 10)
+		platform_r.y = scr_ease_value(platform_r.y, high_pos, 10)
 	break;
 	
 	case 6: // move plaforms up
