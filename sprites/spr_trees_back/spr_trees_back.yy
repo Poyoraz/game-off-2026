@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Backgrounds",
-    "path":"folders/Assets/Backgrounds.yy",
+    "name":"Level1",
+    "path":"folders/Assets/Backgrounds/Level1.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

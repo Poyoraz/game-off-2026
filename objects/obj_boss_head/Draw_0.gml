@@ -12,4 +12,14 @@ if(shockwave_radius > 0) {
 	draw_set_alpha(1)
 }
 
-event_inherited()
+draw_sprite_ext(
+	sprite_index,
+	-1,
+	x,
+	y,
+	0.8,
+	0.8,
+	direction,
+	c_white,
+	1
+)

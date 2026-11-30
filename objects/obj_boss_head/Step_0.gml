@@ -3,6 +3,17 @@ event_inherited();
 
 var _x = x,
 	_y = y
+	
+	
+direction = phase_break
+? direction + irandom_range(-1, 1)
+: max(
+	-40,
+	-40 + ((
+		0.1 + (current_phase * 0.1)
+		- shockwave_timer / 1200
+	) * 45)  - ((shockwave_radius/room_width) * 45)
+)
 
 if(current_phase > 0 && !phase_break) {
 	if(shockwave_timer == 1200) {
@@ -86,10 +97,10 @@ if(current_phase > 0 && !phase_break) {
 	} else if(shockwave_timer > 100) {
 		var _angle = random(360),
 			_dist = 500,
-			_spawn_x = x + lengthdir_x(_dist, _angle),
-			_spawn_y = y + lengthdir_y(_dist, _angle)
+			_spawn_x = x + 300 + lengthdir_x(_dist, _angle),
+			_spawn_y = y - 100 + lengthdir_y(_dist, _angle)
 			
-			var _dir_to_center = point_direction(_spawn_x, _spawn_y, x, y)
+			var _dir_to_center = point_direction(_spawn_x, _spawn_y, x + 300, y - 100)
 			part_type_direction(p_absorb, _dir_to_center, _dir_to_center, 0, 0)
 
 			part_particles_create(part_sys, _spawn_x, _spawn_y, p_absorb, 1)

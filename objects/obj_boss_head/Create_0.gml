@@ -23,6 +23,8 @@ phase_break = false
 increment_phase = method(self, function() {
 	instance_destroy(obj_bullet)
 	
+	phase_break = true
+	
 	var _current_phase_items = boss_phase_items[current_phase],
 		_current_phase_item_count = array_length(_current_phase_items)
 	
@@ -52,6 +54,8 @@ start_new_phase = method(self, function() {
 	)
 	
 	current_phase++
+	
+	phase_break = false
 	
 	if(last_phase == current_phase) {
 		scr_transition_level(room_epilogue_1)
