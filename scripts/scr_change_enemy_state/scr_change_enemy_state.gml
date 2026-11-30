@@ -2,7 +2,8 @@ enum EnemyStates {
 	NONE = 0,
 	GROUND_PATROL,
 	AIR_PATROL,
-	CHASE_PLAYER
+	CHASE_PLAYER,
+	PRE_FLIGHT
 }
 
 function scr_change_enemy_state(enemy_state = EnemyStates.NONE) {
@@ -19,6 +20,7 @@ function __scr_get_enemy_state_map() {
 	_enemy_map[EnemyStates.CHASE_PLAYER] = EnemyBrainChase
 	_enemy_map[EnemyStates.AIR_PATROL] = EnemyBrainAirPatrol
 	_enemy_map[EnemyStates.GROUND_PATROL] = EnemyBrainGroundPatrol
+	_enemy_map[EnemyStates.PRE_FLIGHT] = EnemyBrainPreFlightPatrol
 	
 	return _enemy_map
 }

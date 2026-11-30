@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"EnemyBrainPreFlightPatrol",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"EnemyBrainPreFlightPatrol",
+  "parent":{
+    "name":"Behavior",
+    "path":"folders/Enemies/Behavior.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

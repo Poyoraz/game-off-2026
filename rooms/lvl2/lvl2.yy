@@ -55,8 +55,8 @@
   ],
   "name":"lvl2",
   "parent":{
-    "name":"Levels",
-    "path":"folders/Levels.yy",
+    "name":"Level 2",
+    "path":"folders/Levels/Level 2.yy",
   },
   "parentRoom":{
     "name":"room_base",

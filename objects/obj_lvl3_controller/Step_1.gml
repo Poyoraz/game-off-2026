@@ -21,7 +21,7 @@ switch(level_state) {
 	case 2: // lock cam and shut door, wait before restoring controls so they don't sneak out
 		inst_302A8C73.lock_vertical = false
 		//scr_lock_camera(camera.x,camera.y)
-		alarm_set(0,120)
+		alarm_set(0,55)
 		level_state++
 	break;
 	
@@ -35,26 +35,37 @@ switch(level_state) {
 		platform_r.y = scr_ease_value(platform_r.y, low_pos, 10)
 		
 		if(platform_l.y >= low_pos) {
-			platform_l.lock_vertical = false
-			platform_r.lock_vertical = false
-			
-			//platform_l.min_y =
-			//platform_r.min_x = 
-			
 			level_state++
 		}
 	break;
 	
 	case 5: // summon enemies on plaforms off-screen and raise platforms
 		summon_enemies()
-		platform_l.y = scr_ease_value(platform_l.y, high_pos, 10)
-		platform_r.y = scr_ease_value(platform_r.y, high_pos, 10)
+		level_state++
 	break;
 	
 	case 6: // move plaforms up
-		platform_l.y = scr_ease_value(platform_l.y, high_pos, 10)
-		platform_r.y = scr_ease_value(platform_r.y, high_pos, 10)
+		platform_l.y = scr_ease_value(platform_l.y, high_pos, 10, true)
+		platform_r.y = scr_ease_value(platform_r.y, high_pos, 10, true)
+		if(platform_l.y <= high_pos) {
+			level_state++
+		}
 	break;
+	
+	case 7: // move plaforms up
+		with(obj_enemy) {
+			scr_change_enemy_state(EnemyStates.CHASE_PLAYER)
+		}
+		level_state++
+	break;
+	
+	case 8:
+		break
+	
+	case 9:
+		summon_enemies()
+		level_state++
+		break
 	
 	default:
 		break;

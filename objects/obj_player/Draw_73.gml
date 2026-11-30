@@ -28,10 +28,16 @@ if(ui_transparency > 0) {
 	draw_set_alpha(1)
 }
 
-var _dir = point_direction(x, y, mouse_x, mouse_y)
 
-var _ind_x = x + lengthdir_x(50, _dir),
-	_ind_y = y + lengthdir_y(50, _dir)
+var _grapple_pos = get_hook_pos()
+	
+var _x = _grapple_pos[0],
+	_y = _grapple_pos[1]
+
+var _dir = point_direction(_x, _y, mouse_x, mouse_y)
+
+var _ind_x = _x + lengthdir_x(50, _dir),
+	_ind_y = _y + lengthdir_y(50, _dir)
 
 draw_sprite_ext(
 	spr_hook_indicator,

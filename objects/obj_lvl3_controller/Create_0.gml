@@ -32,14 +32,19 @@ summon_enemies = method(self, function() {
 
     switch(current_phase) {
         case 1:
-		    var _enemy = instance_create_layer(2208, 4200, "Instances", obj_enemy)
-		    array_push(_enemies, _enemy)
-			
-			_enemy = instance_create_layer(5088, 4200, "Instances", obj_enemy)
-		    array_push(_enemies, _enemy)
+		    array_push(
+				_enemies,
+				instance_create_layer(2208, 4200, "Instances", obj_enemy_grounded_laser),
+				instance_create_layer(5088, 4200, "Instances", obj_enemy_grounded_laser)
+			)
 		break;
 		
 		case 2:
+		    array_push(
+				_enemies,
+				instance_create_layer(2208, 4200, "Instances", obj_enemy_grounded_laser),
+				instance_create_layer(5088, 4200, "Instances", obj_enemy_grounded_laser)
+			)
 		
 		break;
 		
@@ -59,5 +64,5 @@ summon_enemies = method(self, function() {
     var _handler = instance_create_layer(3648, 2816, "Instances", obj_enemy_group_handler)
 
     _handler.enemies = _enemies
-    _handler.on_clear = method(obj_lvl3_controller, function() {level_state++})
+    _handler.on_clear = method(obj_lvl3_controller, function() { level_state++; current_phase++  })
 })
