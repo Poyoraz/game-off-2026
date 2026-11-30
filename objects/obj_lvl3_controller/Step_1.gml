@@ -40,6 +40,8 @@ switch(level_state) {
 	break;
 	
 	case 5: // summon enemies on plaforms off-screen and raise platforms
+		layer_set_visible("ShakeFx", true)
+		layer_set_visible("LinearBlurFx", true)
 		summon_enemies()
 		level_state++
 	break;
@@ -92,12 +94,12 @@ switch(level_state) {
 		break
 	
 	case 17:
-		ground1 = instance_create_layer(2720, 9000, layer, obj_moving_platform)
-		
+		ground1 = instance_create_layer(2720, 9000, layer, obj_moving_platform, { drawn_sprite: spr_block_9slice })
+	
 		ground1.image_yscale = 25
 		ground1.image_xscale = 25
 		
-		ground2 = instance_create_layer(4576, 9000, layer, obj_moving_platform)
+		ground2 = instance_create_layer(4576, 9000, layer, obj_moving_platform, { drawn_sprite: spr_block_9slice })
 		
 		ground2.image_yscale = 25
 		ground2.image_xscale = 25
@@ -112,10 +114,14 @@ switch(level_state) {
 		break
 		
 	case 18:
+		layer_set_visible("ShakeFx", false)
+		layer_set_visible("LinearBlurFx", false)
 		platform_l.y = scr_ease_value(platform_l.y, 3292, 60, true)
 		platform_r.y = scr_ease_value(platform_r.y, 3292, 60, true)
 		ground1.y = scr_ease_value(ground1.y, 4232, 60, true)
 		ground2.y = scr_ease_value(ground2.y, 4232, 60, true)
+		
+		fall_speed = scr_ease_value(fall_speed, 0, 60, true)
 		
 		break
 	

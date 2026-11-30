@@ -17,6 +17,12 @@ low_pos = 4500
 mid_pos = 2800
 high_pos = 2300
 
+height = 0
+
+fall_speed = 50
+
+blur_layer_fx = layer_get_fx("LinearBlurFx")
+
 player_x_prev = 0
 
 level_state = 0

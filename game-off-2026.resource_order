@@ -1,4 +1,9 @@
 {
   "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"spr_level_3_9slice_reinforced","order":1,"path":"sprites/spr_level_3_9slice_reinforced/spr_level_3_9slice_reinforced.yy",},
+    {"name":"spr_level_3_9slice","order":4,"path":"sprites/spr_level_3_9slice/spr_level_3_9slice.yy",},
+    {"name":"spr_tile_set_level_3","order":2,"path":"sprites/spr_tile_set_level_3/spr_tile_set_level_3.yy",},
+    {"name":"tile_set_level_3","order":3,"path":"tilesets/tile_set_level_3/tile_set_level_3.yy",},
+  ],
 }
