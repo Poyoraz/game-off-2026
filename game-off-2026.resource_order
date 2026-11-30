@@ -2,8 +2,8 @@
   "FolderOrderSettings":[
     {"name":"Enemy","order":1,"path":"folders/Audio/Enemy.yy",},
     {"name":"Epilogue","order":2,"path":"folders/Audio/Epilogue.yy",},
-    {"name":"Level1","order":7,"path":"folders/Audio/Level1.yy",},
     {"name":"Hazard","order":3,"path":"folders/Audio/Hazard.yy",},
+    {"name":"Level1","order":7,"path":"folders/Audio/Level1.yy",},
     {"name":"Level2","order":8,"path":"folders/Audio/Level2.yy",},
     {"name":"Level3","order":4,"path":"folders/Audio/Level3.yy",},
     {"name":"Level4","order":5,"path":"folders/Audio/Level4.yy",},
