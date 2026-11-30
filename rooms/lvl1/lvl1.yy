@@ -1418,7 +1418,7 @@
           98,97,98,97,98,97,98,97,67,-214,-2147483648,1,160,-649,162,1,163,-9,-2147483648,1,160,-62,162,1,163,
           -214,-2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tile_set_level_1","path":"tilesets/tile_set_level_1/tile_set_level_1.yy",},"userdefinedDepth":true,"visible":true,"x":0,"y":0,},
-    {"$GMREffectLayer":"","%Name":"Fx","depth":150,"effectEnabled":true,"effectType":"_effect_windblown_particles","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Fx","properties":[
+    {"$GMREffectLayer":"","%Name":"Fx","depth":62,"effectEnabled":true,"effectType":"_effect_windblown_particles","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Fx","properties":[
         {"name":"param_sprite","type":2,"value":"spr_snow",},
         {"name":"param_num_particles","type":0,"value":"12",},
         {"name":"param_particle_spawn_time","type":0,"value":"100",},
@@ -1494,7 +1494,7 @@
         {"name":"param_grav_accel","type":0,"value":"300",},
         {"name":"param_debug_grid","type":0,"value":"0",},
       ],"resourceType":"GMREffectLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRTileLayer":"","%Name":"ResistantTiles","depth":250,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ResistantTiles","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":125,"SerialiseWidth":938,"TileCompressedData":[
+    {"$GMRTileLayer":"","%Name":"ResistantTiles","depth":75,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"ResistantTiles","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":125,"SerialiseWidth":938,"TileCompressedData":[
           -73610,-2147483648,3,559,560,561,-935,-2147483648,3,591,592,593,-38,-2147483648,3,559,560,561,-894,-2147483648,
           3,623,624,625,-38,-2147483648,3,591,592,593,-62,-2147483648,2,450,451,-831,-2147483648,2,623,624,-38,
           -2147483648,3,623,624,625,-62,-2147483648,2,482,483,-10390,-2147483648,3,556,557,558,-873,-2147483648,
@@ -1519,7 +1519,7 @@
           2,482,483,-118,-2147483648,2,482,483,-549,-2147483648,4,610,611,643,643,-934,-2147483648,2,642,643,-4662,
           -2147483648,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tile_set_level_1","path":"tilesets/tile_set_level_1/tile_set_level_1.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
-    {"$GMRInstanceLayer":"","%Name":"Instances","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
+    {"$GMRInstanceLayer":"","%Name":"Instances","depth":175,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_5FF16E54","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5FF16E54","objectId":{"name":"obj_parallax_handler","path":"objects/obj_parallax_handler/obj_parallax_handler.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_parallax_handler","path":"objects/obj_parallax_handler/obj_parallax_handler.yy",},"propertyId":{"name":"upward_extra","path":"objects/obj_parallax_handler/obj_parallax_handler.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1280",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":-64.0,},
@@ -1720,7 +1720,7 @@
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":64.0,"y":-64.0,},
         {"$GMRInstance":"v4","%Name":"inst_2FDE50AC","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2FDE50AC","objectId":{"name":"obj_sound_handler","path":"objects/obj_sound_handler/obj_sound_handler.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":-64.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4280491292,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
+    {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4280491292,"depth":275,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
   "name":"lvl1",
   "parent":{

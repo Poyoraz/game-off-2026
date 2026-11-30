@@ -59,5 +59,3 @@ for (var i = 0; i < asset_count; ++i) {
 		1
 	)
 }
-
-draw_text(mouse_x, mouse_y + 100, layer)

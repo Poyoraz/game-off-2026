@@ -2,7 +2,7 @@ asset_order = []
 asset_times = []
 distance_multipliers = []
 
-depth = 195
+depth = layer_get_depth("Background") - 5
 
 asset_count = 0
 
