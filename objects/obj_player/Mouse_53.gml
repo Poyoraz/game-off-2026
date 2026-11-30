@@ -12,16 +12,15 @@ if(scr_hook_head_attached()) {
 	var _x = _grapple_pos[0],
 		_y = _grapple_pos[1]
 	
-	var _dir = point_direction(_x, _y, mouse_x, mouse_y)
+	var _dir = point_direction(x, y, mouse_x, mouse_y)
 	
 	facing_left = mouse_x < x
 	
 	scr_play_sound(snd_grapple_fire)
 	
-	
 	var hook = instance_create_layer(
-		_x, 
-		_y, 
+		x, 
+		y, 
 		layer, 
 		obj_hook, 
 		{

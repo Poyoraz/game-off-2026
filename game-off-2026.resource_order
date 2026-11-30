@@ -1,8 +1,22 @@
 {
-  "FolderOrderSettings":[],
+  "FolderOrderSettings":[
+    {"name":"Enemy","order":1,"path":"folders/Audio/Enemy.yy",},
+    {"name":"Epilogue","order":2,"path":"folders/Audio/Epilogue.yy",},
+    {"name":"Level1","order":7,"path":"folders/Audio/Level1.yy",},
+    {"name":"Hazard","order":3,"path":"folders/Audio/Hazard.yy",},
+    {"name":"Level2","order":8,"path":"folders/Audio/Level2.yy",},
+    {"name":"Level3","order":4,"path":"folders/Audio/Level3.yy",},
+    {"name":"Level4","order":5,"path":"folders/Audio/Level4.yy",},
+    {"name":"Player","order":6,"path":"folders/Audio/Player.yy",},
+  ],
   "ResourceOrderSettings":[
+    {"name":"mus_level_1_battle","order":2,"path":"sounds/mus_level_1_battle/mus_level_1_battle.yy",},
+    {"name":"mus_level_1_calm","order":1,"path":"sounds/mus_level_1_calm/mus_level_1_calm.yy",},
+    {"name":"spr_9slice_level1","order":1,"path":"sprites/spr_9slice_level1/spr_9slice_level1.yy",},
+    {"name":"spr_empty","order":1,"path":"sprites/spr_empty/spr_empty.yy",},
     {"name":"spr_level_3_9slice_reinforced","order":1,"path":"sprites/spr_level_3_9slice_reinforced/spr_level_3_9slice_reinforced.yy",},
     {"name":"spr_level_3_9slice","order":4,"path":"sprites/spr_level_3_9slice/spr_level_3_9slice.yy",},
+    {"name":"spr_snow","order":1,"path":"sprites/spr_snow/spr_snow.yy",},
     {"name":"spr_tile_set_level_3","order":2,"path":"sprites/spr_tile_set_level_3/spr_tile_set_level_3.yy",},
     {"name":"tile_set_level_3","order":3,"path":"tilesets/tile_set_level_3/tile_set_level_3.yy",},
   ],
