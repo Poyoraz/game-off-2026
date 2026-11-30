@@ -2,6 +2,7 @@
   "FolderOrderSettings":[
     {"name":"Level1","order":1,"path":"folders/Assets/Backgrounds/Level1.yy",},
     {"name":"Level4","order":2,"path":"folders/Assets/Backgrounds/Level4.yy",},
+    {"name":"Walk","order":1,"path":"folders/Assets/Player/Walk.yy",},
     {"name":"Enemy","order":1,"path":"folders/Audio/Enemy.yy",},
     {"name":"Epilogue","order":2,"path":"folders/Audio/Epilogue.yy",},
     {"name":"Hazard","order":3,"path":"folders/Audio/Hazard.yy",},
@@ -36,6 +37,8 @@
     {"name":"spr_level_boss_8","order":3,"path":"sprites/spr_level_boss_8/spr_level_boss_8.yy",},
     {"name":"spr_level_boss_9","order":2,"path":"sprites/spr_level_boss_9/spr_level_boss_9.yy",},
     {"name":"spr_mountains","order":2,"path":"sprites/spr_mountains/spr_mountains.yy",},
+    {"name":"spr_player_idle_headless","order":1,"path":"sprites/spr_player_idle_headless/spr_player_idle_headless.yy",},
+    {"name":"spr_player_walk","order":1,"path":"sprites/spr_player_walk/spr_player_walk.yy",},
     {"name":"spr_snow","order":1,"path":"sprites/spr_snow/spr_snow.yy",},
     {"name":"spr_tile_set_level_3","order":2,"path":"sprites/spr_tile_set_level_3/spr_tile_set_level_3.yy",},
     {"name":"spr_trees_back","order":3,"path":"sprites/spr_trees_back/spr_trees_back.yy",},

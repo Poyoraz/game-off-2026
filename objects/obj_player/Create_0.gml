@@ -242,8 +242,15 @@ get_sprite = method(self, function() {
 		return [spr_attack_swipe_2, min(20 - alarm[11], 9)]
 	}
 	
+	if(bottom_collision && abs(horizontal_speed) > 1) {
+		return scr_hook_head_attached()
+			? [spr_player_walk, floor((current_time % 1500) / 375)]
+			: [spr_player_walk_headless, floor((current_time % 1500) / 375)]
+	}
 	
-	return [spr_player_idle, floor((current_time % 1500) / 750) ]
+	return scr_hook_head_attached()
+		? [spr_player_idle, floor((current_time % 1500) / 750) ]
+		: [spr_player_idle_headless, floor((current_time % 1500) / 750) ]
 })
 
 get_hook_pos = method(self, function() {
@@ -253,6 +260,15 @@ get_hook_pos = method(self, function() {
 		return [x, y]
 	} else if(attack_combo_counter == 2) {
 		return [x, y]
+	}
+	
+	if(bottom_collision && abs(horizontal_speed) > 1) {
+		var _image_index = floor((current_time % 1500) / 375) mod 2
+		
+		return [
+			[ x - 83 * _left_multiplier, y - 83 ],
+			[ x - 83 * _left_multiplier, y - 77 ],
+		][_image_index]
 	}
 	
 	var _image_index = floor((current_time % 1500) / 750)
