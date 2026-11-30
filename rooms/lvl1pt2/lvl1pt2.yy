@@ -108,12 +108,14 @@
     {"name":"inst_21283FB2","path":"rooms/lvl1pt2/lvl1pt2.yy",},
     {"name":"inst_3A04783B","path":"rooms/lvl1pt2/lvl1pt2.yy",},
     {"name":"inst_5122B94B","path":"rooms/lvl1pt2/lvl1pt2.yy",},
+    {"name":"inst_250673BB","path":"rooms/lvl1pt2/lvl1pt2.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Player","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":true,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_47368919","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":true,"inheritedItemId":{"name":"inst_47368919","path":"rooms/room_base/room_base.yy",},"inheritItemSettings":false,"isDnd":false,"name":"inst_47368919","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":384.0,"y":1440.0,},
         {"$GMRInstance":"v4","%Name":"inst_36097A04","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":true,"inheritedItemId":{"name":"inst_36097A04","path":"rooms/room_base/room_base.yy",},"inheritItemSettings":false,"isDnd":false,"name":"inst_36097A04","objectId":{"name":"obj_camera","path":"objects/obj_camera/obj_camera.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":32.0,"y":0.0,},
+        {"$GMRInstance":"v4","%Name":"inst_250673BB","colour":4294967295,"frozen":false,"hasCreationCode":true,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_250673BB","objectId":{"name":"obj_trigger_player_enter","path":"objects/obj_trigger_player_enter/obj_trigger_player_enter.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":4480.0,"y":2016.0,},
       ],"layers":[],"name":"Player","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"CommonTiles","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"CommonTiles","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":94,"SerialiseWidth":938,"TileCompressedData":[
           -16,-2147483648,1,32,-307,65,1,35,-81,-2147483648,1,832,-135,801,1,836,-411,-2147483648,1,96,-307,65,
