@@ -1,7 +1,7 @@
 {
   "FolderOrderSettings":[
-    {"name":"Level4","order":2,"path":"folders/Assets/Backgrounds/Level4.yy",},
     {"name":"Level1","order":1,"path":"folders/Assets/Backgrounds/Level1.yy",},
+    {"name":"Level4","order":2,"path":"folders/Assets/Backgrounds/Level4.yy",},
     {"name":"Enemy","order":1,"path":"folders/Audio/Enemy.yy",},
     {"name":"Epilogue","order":2,"path":"folders/Audio/Epilogue.yy",},
     {"name":"Hazard","order":3,"path":"folders/Audio/Hazard.yy",},
