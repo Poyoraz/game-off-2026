@@ -41,7 +41,7 @@ function EnemyBrainGroundPatrol() : EnemyBrain() constructor{
 			}
 		}
 	
-		if(point_distance(enemy.x, enemy.y, obj_player.x, obj_player.y) < enemy.social_distancing) 
+		if(point_distance(enemy.x, enemy.y, obj_player.x, obj_player.y) < enemy.social_distancing * 2) 
 			with(enemy) {
 				scr_play_sound(
 					choose(snd_robot_alert_1, snd_robot_alert_2)

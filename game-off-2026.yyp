@@ -131,12 +131,13 @@
     {"link":"io.gamemaker.gm_effect_recursive_blur-1.0.0","name":"io.gamemaker.gm_effect_recursive_blur-1.0.0","path":"io.gamemaker.gm_effect_recursive_blur-1.0.0.yyp",},
     {"link":"io.gamemaker.gm_filter_screenshake-1.0.0","name":"io.gamemaker.gm_filter_screenshake-1.0.0","path":"io.gamemaker.gm_filter_screenshake-1.0.0.yyp",},
     {"link":"io.gamemaker.gm_filter_linear_blur-1.0.0","name":"io.gamemaker.gm_filter_linear_blur-1.0.0","path":"io.gamemaker.gm_filter_linear_blur-1.0.0.yyp",},
+    {"link":"io.gamemaker.gm_filter_screenshake-1.0.0","name":"io.gamemaker.gm_filter_screenshake-1.0.0","path":"io.gamemaker.gm_filter_screenshake-1.0.0.yyp",},
   ],
   "IncludedFiles":[],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2024.14.1.210",
   },
   "name":"game-off-2026",
   "resources":[
@@ -218,6 +219,7 @@
     {"id":{"name":"lvl1","path":"rooms/lvl1/lvl1.yy",},},
     {"id":{"name":"lvl1pt2","path":"rooms/lvl1pt2/lvl1pt2.yy",},},
     {"id":{"name":"lvl2","path":"rooms/lvl2/lvl2.yy",},},
+    {"id":{"name":"lvl2pt2","path":"rooms/lvl2pt2/lvl2pt2.yy",},},
     {"id":{"name":"lvl3","path":"rooms/lvl3/lvl3.yy",},},
     {"id":{"name":"room_base","path":"rooms/room_base/room_base.yy",},},
     {"id":{"name":"room_epilogue_1","path":"rooms/room_epilogue_1/room_epilogue_1.yy",},},
@@ -651,6 +653,7 @@
     {"roomId":{"name":"room_epilogue_1","path":"rooms/room_epilogue_1/room_epilogue_1.yy",},},
     {"roomId":{"name":"lvl3","path":"rooms/lvl3/lvl3.yy",},},
     {"roomId":{"name":"lvl2","path":"rooms/lvl2/lvl2.yy",},},
+    {"roomId":{"name":"lvl2pt2","path":"rooms/lvl2pt2/lvl2pt2.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

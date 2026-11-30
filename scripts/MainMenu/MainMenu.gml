@@ -8,7 +8,7 @@ function MainMenu() : BaseRoom() constructor{
 					global.persistent_player_data = new PersistentPlayerData()
 					texture_prefetch("Player")
 					
-					room_goto(lvl3)
+					room_goto(lvl2pt2)
 				}
 			}),
 			new ButtonNode("Load Game", {
