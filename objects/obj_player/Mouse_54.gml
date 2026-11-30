@@ -119,7 +119,7 @@ if(bottom_collision) {
 	if(facing_left) {
 		_collision_count = collision_rectangle_list(
 			bbox_left + 30,
-			y - 150,
+			y - 200,
 			bbox_left - 150,
 			y + 150,
 			obj_physics_item,
@@ -131,7 +131,7 @@ if(bottom_collision) {
 	} else {
 		_collision_count = collision_rectangle_list(
 			bbox_right - 30,
-			y - 150,
+			y - 200,
 			bbox_right + 150,
 			y + 150,
 			obj_physics_item,

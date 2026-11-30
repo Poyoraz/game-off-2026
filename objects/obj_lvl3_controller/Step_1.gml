@@ -67,6 +67,58 @@ switch(level_state) {
 		level_state++
 		break
 	
+	case 10:
+		break
+	
+	case 11:
+		summon_enemies()
+		level_state++
+		break
+	
+	case 12:
+		break
+	
+	case 13:
+		summon_enemies()
+		level_state++
+		break
+	
+	case 14:
+		break
+	
+	case 15:
+		summon_enemies()
+		level_state++
+		break
+	
+	case 17:
+		ground1 = instance_create_layer(2720, 9000, layer, obj_moving_platform)
+		
+		ground1.image_yscale = 25
+		ground1.image_xscale = 25
+		
+		ground2 = instance_create_layer(4576, 9000, layer, obj_moving_platform)
+		
+		ground2.image_yscale = 25
+		ground2.image_xscale = 25
+		
+		var _transition = instance_create_layer(3648, 4232, layer, obj_level_transition, {
+			target_room: room_level_4_entrance
+		})
+		
+		_transition.image_xscale = 10
+		
+		level_state++
+		break
+		
+	case 18:
+		platform_l.y = scr_ease_value(platform_l.y, 3292, 60, true)
+		platform_r.y = scr_ease_value(platform_r.y, 3292, 60, true)
+		ground1.y = scr_ease_value(ground1.y, 4232, 60, true)
+		ground2.y = scr_ease_value(ground2.y, 4232, 60, true)
+		
+		break
+	
 	default:
 		break;
 }

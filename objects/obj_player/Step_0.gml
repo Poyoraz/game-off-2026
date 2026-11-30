@@ -55,8 +55,9 @@ if (!controls_disabled) {
 			}
 		}
 		
+		facing_left = held_left
+		
 		if(bottom_collision) {
-			facing_left = held_left
 			
 			if(step_timer < 0) {
 				step_timer = 15

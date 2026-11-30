@@ -1,6 +1,6 @@
 function EnemyBasicGun() : EnemyWeapon() constructor{
 	cooldown = 100
-	range = 800
+	range = 1600
 
 	static tick = function(enemy) {
 		if(point_distance(enemy.x, enemy.y, obj_player.x, obj_player.y) < range) {

@@ -19,6 +19,7 @@
     {"name":"inst_49B98525","path":"rooms/lvl3/lvl3.yy",},
     {"name":"inst_3E21F5CA","path":"rooms/lvl3/lvl3.yy",},
     {"name":"inst_6F67B215","path":"rooms/lvl3/lvl3.yy",},
+    {"name":"inst_137DF59D","path":"rooms/lvl3/lvl3.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -46,6 +47,11 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_music_handler","path":"objects/obj_music_handler/obj_music_handler.yy",},"propertyId":{"name":"ambient_theme","path":"objects/obj_music_handler/obj_music_handler.yy",},"resource":{"name":"mus_level_3_calm","path":"sounds/mus_level_3_calm/mus_level_3_calm.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"mus_level_3_calm",},
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_music_handler","path":"objects/obj_music_handler/obj_music_handler.yy",},"propertyId":{"name":"combat_theme","path":"objects/obj_music_handler/obj_music_handler.yy",},"resource":{"name":"mus_level_3_combat","path":"sounds/mus_level_3_combat/mus_level_3_combat.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"mus_level_3_combat",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1920.0,"y":-128.0,},
+        {"$GMRInstance":"v4","%Name":"inst_137DF59D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_137DF59D","objectId":{"name":"obj_shield_projector","path":"objects/obj_shield_projector/obj_shield_projector.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_shield_projector","path":"objects/obj_shield_projector/obj_shield_projector.yy",},"propertyId":{"name":"attached_to","path":"objects/obj_shield_projector/obj_shield_projector.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"inst_8A128AF",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_shield_projector","path":"objects/obj_shield_projector/obj_shield_projector.yy",},"propertyId":{"name":"offset_x","path":"objects/obj_shield_projector/obj_shield_projector.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"288",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_shield_projector","path":"objects/obj_shield_projector/obj_shield_projector.yy",},"propertyId":{"name":"offset_y","path":"objects/obj_shield_projector/obj_shield_projector.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"-30",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2464.0,"y":2592.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":true,"inheritLayerSettings":true,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],

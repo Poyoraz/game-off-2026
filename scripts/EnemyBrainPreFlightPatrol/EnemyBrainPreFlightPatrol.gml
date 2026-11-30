@@ -1,10 +1,11 @@
 function EnemyBrainPreFlightPatrol() : EnemyBrain() constructor{
 	
+	upward_diff = irandom_range(400, 600)
 	
 	static tick = function(enemy) {
 		var _y_diff = obj_player.y - enemy.y
 		
-		if(abs(_y_diff) < 150) {
+		if((_y_diff < upward_diff && _y_diff > 0) || _y_diff == 0) {
 			with(enemy) {
 				scr_change_enemy_state(EnemyStates.AIR_PATROL)
 			}
@@ -12,7 +13,7 @@ function EnemyBrainPreFlightPatrol() : EnemyBrain() constructor{
 			return
 		}
 		
-		vertical_speed += sign(_y_diff) * 5
+		enemy.vertical_speed = sign(_y_diff) * 30
 		
 	}
 }

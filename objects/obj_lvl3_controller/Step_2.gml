@@ -26,3 +26,10 @@ with(obj_enemy) {
 		instance_destroy()
 	}
 }
+
+with(obj_enemy_flying) {
+	show_debug_message(y)
+	if(y < 1760 && current_state != EnemyStates.PRE_FLIGHT ) { 
+		scr_change_enemy_state(EnemyStates.PRE_FLIGHT)
+	}
+}
