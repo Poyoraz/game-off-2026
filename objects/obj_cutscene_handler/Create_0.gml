@@ -1,3 +1,5 @@
+audio_stop_all()
+
 text_items = []
 
 current_item = -1

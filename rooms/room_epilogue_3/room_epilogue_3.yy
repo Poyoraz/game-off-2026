@@ -57,7 +57,7 @@
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Lava","depth":0,"effectEnabled":true,"effectType":"_filter_underwater","gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_6472FB52","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":true,"inheritedItemId":{"name":"inst_6472FB52","path":"rooms/room_epilogue_base/room_epilogue_base.yy",},"inheritItemSettings":false,"isDnd":false,"name":"inst_6472FB52","objectId":{"name":"obj_lava_handler","path":"objects/obj_lava_handler/obj_lava_handler.yy",},"properties":[
-            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_lava_handler","path":"objects/obj_lava_handler/obj_lava_handler.yy",},"propertyId":{"name":"timer","path":"objects/obj_lava_handler/obj_lava_handler.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"750",},
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_lava_handler","path":"objects/obj_lava_handler/obj_lava_handler.yy",},"propertyId":{"name":"timer","path":"objects/obj_lava_handler/obj_lava_handler.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"1500",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":0.0,},
       ],"layers":[],"name":"Lava","properties":[
         {"name":"g_Distort1Speed","type":0,"value":"0.002",},

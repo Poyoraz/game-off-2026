@@ -1,3 +1,5 @@
+scr_play_sound(mus_level_2_ambient)
+
 text_items = [
 	scribble("Bryn got away safely from the rising lava,[delay,1500] as she left, she saw a volcano form from inside of the Siphon HQ, everyone scrambling to escape.[delay,3600]")
 		.align(fa_center, fa_middle)
@@ -23,7 +25,7 @@ text_items = [
 					"Poyoraz",
 					"flatpancakesss",
 					"Ashtral",
-					"ByeNate",
+					"ArtOfNate",
 					"L'il Toothpick",
 					"Nintendude794",
 					"styxmoth",
@@ -54,7 +56,7 @@ text_items = [
 			array_concat(
 				[", \n"],
 				array_shuffle([
-					"ByeNate: Concept artist for the Dragonic Construct and Bryn. Background Artist for Level 4.",
+					"ArtOfNate: Concept artist for the Dragonic Construct and Bryn. Background Artist for Level 4.",
 					"Ashtral: Sprite Animator for enemies",
 					"styxmoth: Character Animator for Bryn",
 					"Lavvy: Background artist for Level 1 and the Title Screen. Level Assets",
@@ -68,6 +70,7 @@ text_items = [
 		script_execute_ext(
 			string_join, 
 			[
+				", \n",
 				"L'il Toothpick: Lead Sound Designer and Composer.",
 				"nintendude794: Musical Consultant"
 			]
@@ -79,6 +82,7 @@ text_items = [
 		script_execute_ext(
 			string_join, 
 			[
+				", \n",
 				"flatpancakess: Level 1 and Level 2.",
 				"Poyoraz: Level 3 and Level 4"
 			]
