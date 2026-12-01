@@ -88,14 +88,12 @@ check_for_death = method(self, function() {
 	
 	//run animations here sometime
 	
-	audio_stop_all()
-	
 	scr_play_sound(choose(
 		snd_player_hurt_1,
 		snd_player_hurt_2
 	))
 	
-	global.SEND_TO_CHECKPOINT = true
+	global.SEND_TO_CHECKPOINT = SaveHandler.file.checkpoint_activated
 	global.persistent_player_data = new PersistentPlayerData()
 	
 	room_goto(SaveHandler.file.current_level)

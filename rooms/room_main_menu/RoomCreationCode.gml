@@ -9,3 +9,4 @@ instance_create_depth(
 		menu_object: mainmenu
 	}
 )
+

@@ -8,15 +8,17 @@ function MainMenu() : BaseRoom() constructor{
 					global.persistent_player_data = new PersistentPlayerData()
 					texture_prefetch("Player")
 					
+					scr_play_sound(snd_menu_click)
 					room_goto(room_start)
 				}
 			}),
 			new ButtonNode("Load Game", {
 				on_click: function() {
-					global.SEND_TO_CHECKPOINT = true
+					global.SEND_TO_CHECKPOINT = SaveHandler.file.checkpoint_activated
 					global.persistent_player_data = new PersistentPlayerData()
 					texture_prefetch("Player")
 					
+					scr_play_sound(snd_menu_click)
 					room_goto(SaveHandler.file.current_level)
 				}
 			}),
