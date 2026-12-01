@@ -338,11 +338,7 @@ bash = method(self, function(dir) {
 		)
 	
 		transmit_momentum(_momentum_x * 1/2, false, TransmitMomentumType.BASH)
-		transmit_momentum(
-			max(
-				-35,
-				_momentum_y * 1/2
-			), 
+		transmit_momentum(_momentum_y * 1/2, 
 			true, 
 			TransmitMomentumType.BASH
 		)

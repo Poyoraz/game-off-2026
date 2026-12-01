@@ -36,7 +36,7 @@
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
-  "solid":false,
+  "solid":true,
   "spriteId":{
     "name":"spr_text_area",
     "path":"sprites/spr_text_area/spr_text_area.yy",

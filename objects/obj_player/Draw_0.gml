@@ -7,8 +7,8 @@ draw_sprite_ext(
 	_spr_[1],
 	x,
 	y,
-	facing_left ? -0.68 : 0.68,
-	0.68,
+	facing_left ? -0.60 : 0.60,
+	0.60,
 	direction,
 	image_blend,
 	image_alpha

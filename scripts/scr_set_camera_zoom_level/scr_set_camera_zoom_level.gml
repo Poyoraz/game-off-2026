@@ -3,4 +3,7 @@ function scr_set_camera_zoom_level(zoom){
 	
 	obj_camera.zoom_level = zoom
 
+	with(obj_text_area) {
+		recalculate()
+	}
 }

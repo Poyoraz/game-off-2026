@@ -1,8 +1,8 @@
 {
   "$GMRoom":"v1",
   "%Name":"lvl3",
-  "creationCodeFile":"",
-  "inheritCode":true,
+  "creationCodeFile":"rooms/lvl3/RoomCreationCode.gml",
+  "inheritCode":false,
   "inheritCreationOrder":true,
   "inheritLayers":true,
   "instanceCreationOrder":[
