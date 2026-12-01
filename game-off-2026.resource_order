@@ -18,7 +18,6 @@
     {"name":"obj_cutscene_handler","order":1,"path":"objects/obj_cutscene_handler/obj_cutscene_handler.yy",},
     {"name":"obj_dragon_bg_handler","order":1,"path":"objects/obj_dragon_bg_handler/obj_dragon_bg_handler.yy",},
     {"name":"obj_kill_plane","order":1,"path":"objects/obj_kill_plane/obj_kill_plane.yy",},
-    {"name":"room_credits","order":1,"path":"rooms/room_credits/room_credits.yy",},
     {"name":"room_ending","order":6,"path":"rooms/room_ending/room_ending.yy",},
     {"name":"room_epilogue_1","order":1,"path":"rooms/room_epilogue_1/room_epilogue_1.yy",},
     {"name":"room_epilogue_2","order":3,"path":"rooms/room_epilogue_2/room_epilogue_2.yy",},

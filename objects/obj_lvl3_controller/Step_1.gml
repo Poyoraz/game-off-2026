@@ -105,7 +105,7 @@ switch(level_state) {
 		ground2.image_xscale = 25
 		
 		var _transition = instance_create_layer(3648, 4232, layer, obj_level_transition, {
-			target_room: room_level_4_entrance
+			target_room: room_pre_level_4
 		})
 		
 		_transition.image_xscale = 10
@@ -122,6 +122,8 @@ switch(level_state) {
 		ground2.y = scr_ease_value(ground2.y, 4232, 60, true)
 		
 		fall_speed = scr_ease_value(fall_speed, 0, 60, true)
+		
+		SaveHandler.file.clear_flags()
 		
 		break
 	

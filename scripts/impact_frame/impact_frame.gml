@@ -17,6 +17,7 @@ function impact_frame(duration){
 				layer_set_fx("CommonTiles", impact_frame.DARKEN_EFFECT)
 				layer_set_fx("ResistantTiles", impact_frame.DARKEN_EFFECT)
 				layer_set_fx("Player", impact_frame.DARKEN_EFFECT)
+				layer_set_fx("Assets_1", impact_frame.WHITEN_EFFECT)
 				layer_set_fx("Background", impact_frame.WHITEN_EFFECT)
 			},
 			function() {
@@ -25,6 +26,7 @@ function impact_frame(duration){
 				layer_clear_fx("Background")
 				layer_clear_fx("CommonTiles")
 				layer_clear_fx("ResistantTiles")
+				layer_clear_fx("Assets_1")
 			}
 		)
 	])

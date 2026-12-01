@@ -58,12 +58,14 @@ function boss_impact_frame(duration){
 				layer_set_fx("Player", boss_impact_frame.DARKEN_EFFECT)
 				layer_set_fx("Background", boss_impact_frame.WHITEN_EFFECT)
 				layer_set_fx("ShakeLayer", boss_impact_frame.SHAKE_EFFECT)
+				layer_set_fx("Assets_1", impact_frame.WHITEN_EFFECT)
 			},
 			function() {
 				layer_clear_fx("Instances")
 				layer_clear_fx("Player")
 				layer_clear_fx("Background")
 				layer_clear_fx("ShakeLayer")
+				layer_clear_fx("Assets_1")
 				part_particles_clear(obj_boss_head.part_sys)
 			}
 		),

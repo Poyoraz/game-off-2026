@@ -88,6 +88,13 @@ check_for_death = method(self, function() {
 	
 	//run animations here sometime
 	
+	audio_stop_all()
+	
+	scr_play_sound(choose(
+		snd_player_hurt_1,
+		snd_player_hurt_2
+	))
+	
 	global.SEND_TO_CHECKPOINT = true
 	global.persistent_player_data = new PersistentPlayerData()
 	

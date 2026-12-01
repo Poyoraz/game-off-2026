@@ -1,5 +1,5 @@
 function EnemyBasicGun() : EnemyWeapon() constructor{
-	cooldown = 100
+	cooldown = irandom_range(100, 200)
 	range = 1600
 
 	static tick = function(enemy) {

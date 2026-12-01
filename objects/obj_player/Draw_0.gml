@@ -37,11 +37,6 @@ if(instance_exists(bashing)) {
 	
 	var _arrow_x = lengthdir_x(175, _dir),
 		_arrow_y = lengthdir_y(175, _dir)
-	
-	draw_set_colour(c_purple)
-	draw_arrow(x, y, x + _arrow_x, y + _arrow_y, 15)
-	
-	draw_text(x, y, _dir)
 }
 
 if(dash_cooldown > 0) {
