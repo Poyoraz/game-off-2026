@@ -4,6 +4,8 @@ _initialized = false
 
 
 update = method(self, function() {
+	if(!_initialized) return;
+	
 	var _prev_song = scr_get_audio_playing(self),
 		_new_song = scr_get_current_song()
 		
